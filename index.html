@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batik Nusantara</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header class="main-header">
+        <!-- Logo Website -->
+        <div class="logo"></div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="flex h-[100%] items-center gap-[2px]">
+                <li><a class="border p-[8px] rounded" href="#home">Home</a></li>
+                <li><a class="border p-[8px] rounded" href="#about">About</a></li>
+                <li><a class="border p-[8px] rounded" href="#gallery">Gallery</a></li>
+                <li><a class="border p-[8px] rounded" href="#contact-us">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h1 class="text-[36px] font-bold">Welcome <span id="username"></span> to Batik Nusantara</h1>
+            <p class="text-[18px]">Explore the rich heritage of Indonesian Batik from various regions across the archipelago.</p>
+        </section>
+
+        <hr>
+
+        <!-- Profile Section -->
+        <section id="about" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[30px] font-bold">About Batik Nusantara</h2>
+            <p class="text-[18px]">Batik Nusantara Store is a place that showcases the rich cultural heritage of Indonesia through a diverse collection of batik from various regions across the archipelago. The store offers not only hand-drawn and stamped batik fabrics, but also ready-to-wear clothing, accessories, and handcrafted items featuring traditional batik patterns. Combining traditional aesthetics with modern trends, Batik Nusantara Store is the perfect destination for batik enthusiasts and tourists looking to bring home a piece of authentic Indonesian culture. Every product reflects the beauty, philosophy, and deep values embedded in batik motifs from Sabang to Merauke.</p>
+        </section>
+
+        <hr>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[30px] font-bold">Gallery</h2>
+            <p class="text-[18px]"></p>
+            <div class="slider">
+              <button class="prev">&#10094;</button>
+              <div class="slides-container">
+                <img src="asset//batik1.jpg" alt="Batik Pattern 1" class="slide active" />
+                <img src="asset/batik2.jpg" alt="Batik Pattern 2" class="slide" />
+                <img src="asset/batik3.jpg" alt="Batik Pattern 3" class="slide" />
+              </div>
+            <button class="next">&#10095;</button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Message Us Section -->
+        <section id="contact-us" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[30px] font-bold">Message Us</h2>
+            <form>
+                <div class="mb-[10px]">
+                    <label for="name" class="block mb-[5px]">Name:</label>
+                    <input type="text" id="name" name="name" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="email" class="block mb-[5px]">Email:</label>
+                    <input type="email" id="email" name="email" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="message" class="block mb-[5px]">Message:</label>
+                    <textarea id="message" name="message" class="border p-[8px] rounded w-[300px] h-[100px]"
+                        required></textarea>
+                </div>
+                <button type="button" onclick="validateForm()"
+                    class="bg-blue-500 text-white p-[10px] rounded hover:bg-blue-600">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <p class="text-center p-[20px] bg-gray-200">© 2025 butiknusantara. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript External -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

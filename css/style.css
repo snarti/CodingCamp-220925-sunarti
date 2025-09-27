@@ -1,0 +1,64 @@
+.logo {
+    height: 75px;
+    background-color: lightgray;
+    width: 75px;
+    border-radius: 50%;
+    background-image: url(../asset/logo.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Slider styles */
+.slider {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.slides-container {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(184, 92, 56, 0.7);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  user-select: none;
+}
+
+.slider .prev {
+  left: 10px;
+}
+
+.slider .next {
+  right: 10px;
+}
+
+.slider button:hover {
+  background-color: rgba(184, 92, 56, 1);
+}
